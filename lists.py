@@ -1,35 +1,53 @@
 def main():
-    # Let's talk lists
     
-    # this is a list
-    nums = [1,2,3] 
+    # Let's Start wit Lists
     
-    # Accessing elements through indexing
+    # Let's see List methods first
     
-    print(nums[0])
-    print(nums[1])
-    print(nums[2])
+    # this is a List , []
+    numbers = [3,1,5]
     
-    # Modifying Elements
-    # we changed index 0 element with 33
-    nums[0] = 33
+    # adding an element at the end of a list / to append
     
-    print(nums[0])
+    numbers.append(4)
+    print(numbers)
     
-    # Adding Elements
+    # inserting an element at an index position in the list
     
-    # # Adding at the end of a list
-    nums.append(6)
+    # first parameter is the index , second the element
+    numbers.insert(0,9) 
+    print(numbers)
     
-    print(nums[3])
+    # removing a match in the list
+    # the element u wish to remove should be present , else it's an error
+    numbers.remove(9)
+    print(numbers)
     
-    # # adding element at an index , basically replacing
-    # first parameter for the index position , second for the actual element
-    nums.insert(3 , 8)
+    # removing the last element / pop
     
-    print(nums[3])
+    numbers.pop()
+    print(numbers)
     
-    # Removing elements
+    # reversing the order 
+    numbers.reverse()
+    print(numbers)
+    
+    # counting occurences of element in a list , inside the () put the element u wnat to know occurences for
+    print(numbers.count(1))
+    
+    # sorting in place
+    numbers.sort() # ascending order
+    print(numbers)
+    
+    
+     # sorting in place
+    numbers.sort()
+    print(numbers)
+    
+    # finding position the list / index
+    print(numbers[0])
+    
+    
     
     
 main()

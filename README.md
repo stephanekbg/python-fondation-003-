@@ -4,9 +4,20 @@ let's talk loops for , while break and continue , data stuctures like dict , lis
 
 # Lists
 
-this is a List
-numbers = [1,2,3]
-[]: remember this , this is for lists
-we access elements by indexing
-numbers[0] #first element
-numbers[-1] #last element
+think of them as dynaic containers
+
+ordered , mutable and allows duplicates
+
+here are the essential Methods used for Lists
+
+## List Methods
+
+numbers = [3, 1, 5]
+numbers.append(x) → add at end
+numbers.insert(i, x) → insert at position
+numbers.remove(x) → remove first match
+numbers.pop() → remove last (or by index)
+numbers.sort() → sort in-place
+numbers.reverse() → reverse order
+numbers.count(x) → count occurrences
+numbers.index(x) → find position
