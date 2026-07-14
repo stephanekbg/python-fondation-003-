@@ -113,3 +113,31 @@ It’s how Python handles errors without crashing your program.
 🔁 Basic Structure
 try: # code that might cause an error
 except: # what to do if an error happens
+
+- so inside the try block:
+  we put everything that may cause error
+- that we catch the error with a specific expect block : and provide insight (print a message or some) ; note that we can have multiple except block based on different expectations
+
+the we have an else block : this runs only if there is no error
+
+and we have an optional final block:
+this runs no matter what but more on this later
+
+()
+Think of it like this:
+
+try → “attempt this”
+
+except → “if it fails, do this instead”
+
+else → “if it works, do this”
+
+finally → “always do this”
+
+: don't fall on the trap of catching every error , expect something based on what you're building and have a specific cath for that particular thing
+
+When dealing with loops , in terms of looping until we get the right input for example
+
+the else block is not useful , since we can break inside the try block after we're done with whaat needs to be done
+
+s in this specific situation we don't need the else block
