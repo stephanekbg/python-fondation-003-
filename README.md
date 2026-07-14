@@ -78,3 +78,38 @@ for i in range(len(data)): # access data[i]
 [ TRANSFORM for item in iterable if FILTER ]
 FILTER → decides if the item is included
 TRANSFORM → decides what the item becomes
+
+$$
+structured number engine
+
+    # BUILD — Structured Number Engine
+
+        # Build a system that:
+
+        # iterates from 1 to N
+        # labels each number (even/odd)
+        # transforms values (square, cube, etc.)
+        # stores results in a list
+        # Think:
+        # what structure holds results?
+        # where does transformation happen?
+
+    # Answers:
+    the structure that holds results is a list with dictionaries inside
+
+    the transformation happen , in the cubes and squares , label and number are just for visuals regarding the filtering with the if statement
+
+
+
+
+$$
+
+## 🧠 What is try / except?
+
+It’s how Python handles errors without crashing your program.
+
+👉 Instead of stopping execution, you catch the error and handle it.
+
+🔁 Basic Structure
+try: # code that might cause an error
+except: # what to do if an error happens
